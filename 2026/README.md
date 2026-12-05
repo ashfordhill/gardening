@@ -2,11 +2,18 @@
 
 - [2026](#2026)
   - [Garden](#garden)
+    - [November Update](#november-update)
+      - [Back](#back)
+      - [Front](#front)
+      - [Japanese Barberry and Maples](#japanese-barberry-and-maples)
+      - [Late-season Blooms](#late-season-blooms)
+      - [Chrysanthemums](#chrysanthemums)
+      - [Misc](#misc)
     - [September Update](#september-update)
       - [Sunflower Finale](#sunflower-finale)
       - [Gifts from Violin Teacher](#gifts-from-violin-teacher)
       - [Kill the Grass!](#kill-the-grass)
-      - [Front Transplanting](#front-transplanting)
+      - [Front Yard](#front-yard)
       - [Moss](#moss)
       - [Critters](#critters)
       - [Current State](#current-state)
@@ -14,13 +21,166 @@
     - [June Update](#june-update)
     - [May Update](#may-update)
       - [New Plants](#new-plants)
-      - [Front Yard](#front-yard)
+      - [Front Yard](#front-yard-1)
       - [Backyard](#backyard)
       - [Tulips from Fall-planting last year](#tulips-from-fall-planting-last-year)
       - [First Peonys](#first-peonys)
       - [Blossoms](#blossoms)
 
 ## Garden
+
+### November Update
+
+#### Back
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <img src="media/back-11-5.JPEG" alt="Back garden on November 5" width="240" />
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="media/back-11-18.JPEG" alt="Back garden on November 18" width="240" />
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="media/back-12-4.JPEG" alt="Back garden on December 4" width="240" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><em>11/5</em></td>
+    <td align="center"><em>11/18</em></td>
+    <td align="center"><em>12/4</em></td>
+  </tr>
+</table>
+
+- The clover is certainly happy!
+
+#### Front
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <img src="media/front-11-12.JPEG" alt="Front garden on November 12" width="240" />
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="media/front-11-18.JPEG" alt="Front garden on November 18" width="240" />
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="media/front-12-4.JPEG" alt="Front garden on December 4" width="240" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><em>11/12</em></td>
+    <td align="center"><em>11/18</em></td>
+    <td align="center"><em>12/4</em></td>
+  </tr>
+</table>
+
+- Moved ornamental grasses and some coral bells around since the last update.
+
+#### Japanese Barberry and Maples
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <a href="https://mrmaple.com/products/buy-berberis-thunbergii-atropurpurea-rose-glow-japanese-barberry">
+        <img src="media/back-11-22-japanese-barberry.JPEG" alt="Japanese barberry on November 22" width="240" />
+      </a>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://mrmaple.com/products/buy-acer-palmatum-hime-shojo-dwarf-red-japanese-maple">
+        <img src="media/front-11-22-hime-shojo-maple.JPEG" alt="Hime Shojo Japanese maple on November 22" width="240" />
+      </a>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://mrmaple.com/products/buy-acer-palmatum-ryusen-japanese-maple">
+        <img src="media/front-11-22-ryusen-maple.JPEG" alt="Ryusen Japanese maple on November 22" width="240" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><em>11/22</em></td>
+    <td align="center"><em>11/22</em></td>
+    <td align="center"><em>11/22</em></td>
+  </tr>
+</table>
+
+- [Japanese barberry](https://mrmaple.com/products/buy-berberis-thunbergii-atropurpurea-rose-glow-japanese-barberry)
+- [Hime Shojo Japanese maple](https://mrmaple.com/products/buy-acer-palmatum-hime-shojo-dwarf-red-japanese-maple)
+- [Ryusen Japanese maple](https://mrmaple.com/products/buy-acer-palmatum-ryusen-japanese-maple)
+
+#### Late-season Blooms
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <img src="media/back-11-4-sunflower.JPEG" alt="A sunflower still blooming in the backyard on November 4" width="240" />
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="media/cosmos-11-10.JPEG" alt="A bee on a late cosmos on November 10" width="240" />
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="media/12-4-spider-lily-early.JPEG" alt="Spider lily bulbs sprouting early on December 4" width="240" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><em>11/4</em></td>
+    <td align="center"><em>11/10</em></td>
+    <td align="center"><em>12/4</em></td>
+  </tr>
+</table>
+
+- It's unusual to see blooms this time of year, yet here we are. 
+- In the third photo, a spider lily bulb I planted this fall started sprouting recently - it's not gonna be able to bloom this season.
+
+#### Chrysanthemums
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <img src="media/vase-11-6.JPEG" alt="White chrysanthemums in a vase on November 6" width="240" />
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="media/chrysanthemums-pink.JPEG" alt="Pink chrysanthemums blooming in the garden on November 22" width="240" />
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="media/vase-11-24-pink.JPEG" alt="Pink chrysanthemums in a vase on November 24" width="240" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><em>11/6</em></td>
+    <td align="center"><em>11/22</em></td>
+    <td align="center"><em>11/24</em></td>
+  </tr>
+</table>
+
+- Didn't know these chrysanthemums turn from white to pink; that color change was not listed on <a href="https://www.bluestoneperennials.com/MVALO.html">Bluestone Perennials</a>.
+
+#### Misc
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <img src="media/seeds-11-6.JPEG" alt="Collected flower seeds on November 6" width="240" />
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="media/toy-sculptures.JPEG" alt="Colorful toy sculptures" width="240" />
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="media/12-4-moss-on-maple.JPEG" alt="Moss growing on a maple tree trunk" width="240" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><em>11/6</em></td>
+    <td align="center"><em>11/19</em></td>
+    <td align="center"><em>12/4</em></td>
+  </tr>
+</table>
+
+- Started collecting some seeds from the flowers. It would also be cool to make a book of pressed flower samples. 
+- Bought some local artwork at the music center. 
+- Appreciating the moss on this maple tree (not on my property) - it's got lovely bark!
+
+---
 
 ### September Update
 
